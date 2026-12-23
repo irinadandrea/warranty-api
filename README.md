@@ -35,6 +35,8 @@ Create a `.env` file from `.env.example` and set `DATABASE_URL`,
 `JWT_ACCESS_SECRET`, and `JWT_REFRESH_SECRET`. The access and refresh secrets
 must be different in production.
 
+Interactive API docs (Swagger) are available at `/docs` once the app is running.
+
 Authentication endpoints:
 
 - `POST /auth/register` with `email`, `password` (at least 8 characters), and `name`.
