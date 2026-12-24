@@ -20,7 +20,8 @@
     "test:cov": "jest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
     "test:e2e": "jest --config ./test/jest-e2e.json",
-    "vercel-build": "prisma generate && prisma migrate deploy && nest build"
+    "vercel-build": "prisma generate && prisma migrate deploy && nest build && npm run docs:assets",
+    "docs:assets": "node -e \"const fs=require('fs');const d=require('swagger-ui-dist').getAbsoluteFSPath();fs.mkdirSync('public/docs',{recursive:true});for(const f of ['swagger-ui.css','swagger-ui-bundle.js','swagger-ui-standalone-preset.js','favicon-16x16.png','favicon-32x32.png'])fs.copyFileSync(d+'/'+f,'public/docs/'+f)\""
   },
   "dependencies": {
     "@nestjs/common": "^12.0.1",
