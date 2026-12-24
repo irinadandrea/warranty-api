@@ -35,7 +35,9 @@ Create a `.env` file from `.env.example` and set `DATABASE_URL`,
 `JWT_ACCESS_SECRET`, and `JWT_REFRESH_SECRET`. The access and refresh secrets
 must be different in production.
 
-Interactive API docs (Swagger) are available at `/docs` once the app is running.
+Live API and interactive docs (Swagger): https://warranty-api-delta.vercel.app/docs
+
+Locally, the docs are available at `/docs` once the app is running.
 
 Authentication endpoints:
 
